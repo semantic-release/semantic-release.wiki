@@ -13,7 +13,7 @@ or with extra options:
 ```json
 "release": {
   "verification": {
-    "name": "cracks",
+    "path": "cracks",
     "silent": true
    }
 }
@@ -25,7 +25,7 @@ The `options` object contains the options defined in the `package.json` `release
 
 ```json
 {
-  "name": "cracks",
+  "path": "cracks",
   "silent": true,
   "type": "minor",
   "commits": [
